@@ -1,7 +1,7 @@
 {
   "title": "Weekend-night activity aggregates for 29 cities, 2014-2026",
   "upload_type": "dataset",
-  "version": "0.1",
+  "version": "0.1.0",
   "access_right": "open",
   "license": "other-nc",
   "creators": [{"name": "Bui, Philip", "affiliation": "New York University"}],

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and repeat the attribution lines of each record's NOTICE.md."
 title: "Weekend-night activity aggregates for 29 cities, 2014-2026"
-version: "0.1"
+version: "0.1.0"
 date-released: "2026-11-29"
 type: dataset
 authors:
@@ -10,4 +10,11 @@ authors:
     email: phi.bui@nyu.edu
     affiliation: New York University
 repository-code: "https://github.com/phbui/night-activity-aggregates"
-license-url: "https://github.com/phbui/night-activity-aggregates#licences"
+license-url: "https://github.com/phbui/night-activity-aggregates/blob/main/LICENSE.md"
+abstract: "Aggregate counts of city activity on weekend nights and midweek nights from open transit, bike-share, taxi, police, fire-brigade, 311 and pedestrian-sensor records, annual summaries of satellite night light, and tests of dated night restrictions, for 29 cities. Four licence records."
+keywords:
+  - night-time lights
+  - VIIRS
+  - urban activity
+  - open data
+  - mobility
