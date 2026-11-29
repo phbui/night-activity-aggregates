@@ -30,7 +30,7 @@ It does not suit estimates of the number of people in a place, comparisons of le
 
 ## Distribution
 
-The dataset is distributed through this GitHub repository and an archived copy on Zenodo. Four licences apply by folder: CC BY 4.0, ODbL 1.0, CC BY-SA 4.0 and CC BY-NC 4.0. Rows from sources whose terms bar a stand-alone dataset are not distributed.
+The dataset is distributed through this GitHub repository and an archived copy on Zenodo (https://doi.org/10.5281/zenodo.24665629). Four licences apply by folder: CC BY 4.0, ODbL 1.0, CC BY-SA 4.0 and CC BY-NC 4.0. Rows from sources whose terms bar a stand-alone dataset are not distributed.
 
 ## Maintenance
 

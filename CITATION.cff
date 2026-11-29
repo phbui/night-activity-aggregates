@@ -9,6 +9,14 @@ authors:
     given-names: Philip
     email: phi.bui@nyu.edu
     affiliation: New York University
+doi: 10.5281/zenodo.24665629
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24665629
+    description: "Concept DOI for all versions"
+  - type: doi
+    value: 10.5281/zenodo.24665630
+    description: "Version 0.1.0"
 repository-code: "https://github.com/phbui/night-activity-aggregates"
 license-url: "https://github.com/phbui/night-activity-aggregates/blob/main/LICENSE.md"
 abstract: "Aggregate counts of city activity on weekend nights and midweek nights from open transit, bike-share, taxi, police, fire-brigade, 311 and pedestrian-sensor records, annual summaries of satellite night light, and tests of dated night restrictions, for 29 cities. Four licence records."

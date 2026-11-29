@@ -3,6 +3,7 @@
 [![check](https://github.com/phbui/night-activity-aggregates/actions/workflows/check.yaml/badge.svg)](https://github.com/phbui/night-activity-aggregates/actions/workflows/check.yaml)
 [![Data: four licences](https://img.shields.io/badge/data-CC%20BY%20%7C%20ODbL%20%7C%20CC%20BY--SA%20%7C%20CC%20BY--NC-lightgrey.svg)](LICENSE.md)
 [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-blue.svg)](CHANGELOG.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665629.svg)](https://doi.org/10.5281/zenodo.24665629)
 
 **Open aggregates of city activity on weekend nights, with satellite night light for the same districts.** The tables hold counts from transit, bike share, taxi, police, fire brigade, 311 and pedestrian-sensor records for 12 cities, annual night-light summaries for 29 cities, and tests of dated night restrictions such as curfews and stay-home orders. Every table holds aggregates. No trip record, address or person record appears.
 
@@ -88,7 +89,9 @@ The author read the licence of each source at the provider in November 2026 and 
 
 See [CITATION.cff](CITATION.cff), which GitHub's "Cite this repository" button reads.
 
-Bui, P. (2026). Weekend-night activity aggregates for 29 cities, 2014-2026 (Version 0.1.0) [Data set]. https://github.com/phbui/night-activity-aggregates
+Bui, P. (2026). Weekend-night activity aggregates for 29 cities, 2014-2026 (Version 0.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24665630
+
+The concept DOI [10.5281/zenodo.24665629](https://doi.org/10.5281/zenodo.24665629) always points to the newest version.
 
 Please also cite the sources named in the `NOTICE.md` of each record that you reuse.
 
