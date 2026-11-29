@@ -56,6 +56,6 @@ The author read the licence of each source at the provider in November 2026 and 
 
 ## Citation
 
-Bui, P. (2026). Weekend-night activity aggregates for 29 cities, 2014-2026 (Version 0.1) [Data set]. GitHub. https://github.com/phi-nyu/night-activity-aggregates
+Bui, P. (2026). Weekend-night activity aggregates for 29 cities, 2014-2026 (Version 0.1) [Data set]. GitHub. https://github.com/phbui/night-activity-aggregates
 
 Please also cite the sources named in the `NOTICE.md` of each record that you reuse.
