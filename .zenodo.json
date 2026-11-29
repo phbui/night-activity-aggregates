@@ -1,0 +1,15 @@
+{
+  "title": "Weekend-night activity aggregates for 29 cities, 2014-2026",
+  "upload_type": "dataset",
+  "version": "0.1",
+  "access_right": "open",
+  "license": "other-nc",
+  "creators": [{"name": "Bui, Philip", "affiliation": "New York University"}],
+  "description": "<p>Aggregate counts of city activity on weekend nights and midweek nights, annual summaries of satellite night light, and tests of dated night restrictions, for 29 cities. Every table holds aggregates. No trip record, address or person record appears.</p><p><strong>Licences.</strong> The sources carry different licences, so the data sit in four folders. Each folder holds its own LICENSE.txt and NOTICE.md. Record A is CC BY 4.0. Record B is ODbL 1.0. Record C is CC BY-SA 4.0. Record D is CC BY-NC 4.0 and allows non-commercial reuse only. The label of this Zenodo record, Other (Non-Commercial), is the strictest of the four. A reuse must follow the licence of the folder it takes from and must repeat the attribution lines of that folder's NOTICE.md.</p><p>Contact: phi.bui@nyu.edu.</p>",
+  "keywords": ["night-time lights", "VIIRS", "Black Marble", "urban activity", "nightlife", "open data", "mobility", "curfew"],
+  "notes": "Licences differ by folder: CC BY 4.0, ODbL 1.0, CC BY-SA 4.0 and CC BY-NC 4.0. See the LICENSE.txt and NOTICE.md of each folder.",
+  "related_identifiers": [
+    {"identifier": "10.5067/VIIRS/VNP46A2.002", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "10.5067/VIIRS/VNP46A1.002", "relation": "isDerivedFrom", "resource_type": "dataset"}
+  ]
+}
