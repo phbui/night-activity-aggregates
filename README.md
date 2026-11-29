@@ -1,4 +1,4 @@
-# Weekend-night activity aggregates for 30 cities
+# Weekend-night activity aggregates for 29 cities
 
 This repository holds aggregate counts of city activity on weekend nights and midweek nights, annual summaries of satellite night light, and tests of dated night restrictions. Philip Bui (New York University) built it for the study "Detection floors of daily satellite night light for city activity shocks, with ground records for comparison". Every table holds aggregates. No trip record, address or person record appears.
 
@@ -48,7 +48,7 @@ Some rows that the study counts are absent from this repository, because their t
 - Daily rows of Seoul Metro lines 1 to 8 (KOGL type 3, no modification) and Philadelphia crime rows.
 - Outlines of Seattle, Dallas, New Orleans, Baltimore and Seoul. The light rows of these cities are in Record A and carry unit ids without geometry.
 
-The released tables therefore hold 84 effect-test rows, and the study counts 123 tests.
+The released tables therefore hold 84 effect-test rows, and the study counts 123 tests. The study covers 30 cities, and this release holds rows or outlines for 29 of them.
 
 ## Limits of the licence review
 
@@ -56,6 +56,6 @@ The author read the licence of each source at the provider in November 2026 and 
 
 ## Citation
 
-Bui, P. (2026). Weekend-night activity aggregates for 30 cities, 2014-2026 (Version 0.1) [Data set]. GitHub. https://github.com/phi-nyu/night-activity-aggregates
+Bui, P. (2026). Weekend-night activity aggregates for 29 cities, 2014-2026 (Version 0.1) [Data set]. GitHub. https://github.com/phi-nyu/night-activity-aggregates
 
 Please also cite the sources named in the `NOTICE.md` of each record that you reuse.
