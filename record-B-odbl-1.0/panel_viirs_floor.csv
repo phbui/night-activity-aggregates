@@ -1,0 +1,2 @@
+city,units,floor_80,floor_50,null_sd,clear_nights,persistence,persistence_p,persistence_n,lag1_autocorr,licence_record,outline_file
+paris,20,6.5,4.0,0.0271,150.0,0.2241,0.34229,20,0.111,B,units/paris.geojson

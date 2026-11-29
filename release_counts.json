@@ -1,0 +1,50 @@
+{
+ "A": {
+  "panel_night_counts.csv": 45134,
+  "panel_excess_change.csv": 3358,
+  "panel_viirs_annual.csv": 20427,
+  "panel_viirs_floor.csv": 28,
+  "panel_shock_windows.csv": 125258,
+  "shocks.csv": 49,
+  "shock_tests.csv": 81,
+  "panel_unit_covariates.csv": 417,
+  "outline_files": 19,
+  "outline_features": 2295
+ },
+ "B": {
+  "panel_night_counts.csv": 5376,
+  "panel_excess_change.csv": 346,
+  "panel_viirs_annual.csv": 220,
+  "panel_viirs_floor.csv": 1,
+  "panel_shock_windows.csv": 0,
+  "shocks.csv": 2,
+  "shock_tests.csv": 2,
+  "panel_unit_covariates.csv": 0,
+  "outline_files": 3,
+  "outline_features": 1489
+ },
+ "C": {
+  "panel_night_counts.csv": 0,
+  "panel_excess_change.csv": 0,
+  "panel_viirs_annual.csv": 0,
+  "panel_viirs_floor.csv": 0,
+  "panel_shock_windows.csv": 0,
+  "shocks.csv": 0,
+  "shock_tests.csv": 0,
+  "panel_unit_covariates.csv": 0,
+  "outline_files": 1,
+  "outline_features": 24
+ },
+ "D": {
+  "panel_night_counts.csv": 1714,
+  "panel_excess_change.csv": 66,
+  "panel_viirs_annual.csv": 0,
+  "panel_viirs_floor.csv": 0,
+  "panel_shock_windows.csv": 1868,
+  "shocks.csv": 1,
+  "shock_tests.csv": 1,
+  "panel_unit_covariates.csv": 0,
+  "outline_files": 1,
+  "outline_features": 155
+ }
+}
