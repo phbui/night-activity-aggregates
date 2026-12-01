@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below and repeat the attribution lines of each record's NOTICE.md."
 title: "Weekend-night activity aggregates for 29 cities, 2014-2026"
-version: "0.1.0"
-date-released: "2026-11-29"
+version: "0.1.1"
+date-released: "2026-12-01"
 type: dataset
 authors:
   - family-names: Bui
