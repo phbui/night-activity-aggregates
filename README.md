@@ -7,7 +7,9 @@
 
 **Open aggregates of city activity on weekend nights, with satellite night light for the same districts.** The tables hold counts from transit, bike share, taxi, police, fire brigade, 311 and pedestrian-sensor records for 12 cities, annual night-light summaries for 29 cities, and tests of dated night restrictions such as curfews and stay-home orders. Every table holds aggregates. No trip record, address or person record appears.
 
-![Share of planted falls that the detection test noticed, against the size of the fall, for a month-long event in the median of 12 cities. The test notices four falls in five once the fall reaches 19 percent.](docs/detection-curve.png)
+![Change in the average light of 28-night windows in New York, 2017 to 2019, with no added change. The shaded normal range runs from 13 percent lower to 20 percent higher. A planted 10 percent fall stays inside the range. A planted 19 percent fall leaves it.](docs/noise-range-nyc.png)
+
+In New York, a month without real change still varies from 13 percent lower to 20 percent higher. A citywide fall of 19 percent over a month is the smallest that the detection test catches four times in five.
 
 Philip Bui (New York University) built the dataset for the study "Detection floors of daily satellite night light for city activity shocks, with ground records for comparison". Contact: [phi.bui@nyu.edu](mailto:phi.bui@nyu.edu).
 
