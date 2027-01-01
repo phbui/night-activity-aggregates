@@ -1,0 +1,7 @@
+kind = "project"
+status = "finished"
+paper = "none: a data release without a paper"
+exempt = [
+  { id = "C-DEPS", reason = "The one script uses the Python standard library only." },
+  { id = "C-LICENSE-ID", reason = "Each of the four records has its own licence, listed in LICENSE.md." },
+]
